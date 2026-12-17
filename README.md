@@ -15,9 +15,7 @@ Cara pasangnya:
 
 ## Screenshot
 
-<!-- 
-![Layar judul](screenshots/title.png)
--->
+
 
 ## Isinya
 
@@ -32,6 +30,6 @@ Cara pasangnya:
 
 Dibuat oleh **Samuel**. Ide, konsep, dan arah pengembangannya dari Samuel, begitu juga game sebelumnya, Aurora Drift 2, yang jadi dasar versi ini.
 
-Untuk versi 3, Samuel dibantu **Claude** (AI buatan Anthropic) buat nulis kode dan ngembangin fitur-fiturnya.
+Untuk versi 3, Samuel dibantu **Claude AI** buat ngembangin fitur-fiturnya.
 
 © 2026 Samuel
