@@ -13,11 +13,7 @@ Cara pasangnya:
 2. Buka filenya. Kalau muncul peringatan, izinkan **instal dari sumber tidak dikenal**.
 3. Instal, lalu buka. Mainnya paling enak dalam posisi **landscape**.
 
-## Screenshot
-
-
-
-## Isinya
+## Isi
 
 - Dunia seluas 12 × 12 km dengan 10 wilayah: kota, pasar, danau beku, hutan, puncak gunung, pelabuhan, dan Desa Kutub
 - 13 karakter yang bisa dimainkan, 23 NPC bernama, dan lebih dari 90 item
