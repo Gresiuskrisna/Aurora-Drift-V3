@@ -6,7 +6,7 @@ Game petualangan dunia terbuka di utara yang bersalju, pas malam Natal, dengan a
 
 ## Download
 
-**[⬇ Download APK](aurora-drift-3.apk)**
+**[⬇ Download APK](auroradrift3-v1.0.0-2.apk)**
 
 Cara pasangnya:
 1. Download APK-nya di HP Android.
