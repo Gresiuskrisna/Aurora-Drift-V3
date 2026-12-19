@@ -55,6 +55,6 @@ Cara pasangnya:
 
 Dibuat oleh **Samuel**. Ide, konsep, dan arah pengembangannya dari Samuel, begitu juga Aurora Drift 2, game awal yang jadi dasar seri ini.
 
-Untuk versi 3 dan 4, Samuel dibantu **Claude AI** buat ngembangin fitur-fiturnya.
+Untuk versi 3 dan 4, Samuel dibantu **Claude AI** buat ngembangin fitur-fiturnya terutama pada UI nya.
 
 © 2026 Samuel
